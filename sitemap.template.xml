@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://YOUR-PUBLIC-DOMAIN with the confirmed domain, save as sitemap.xml, then add its absolute URL to robots.txt. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-PUBLIC-DOMAIN/</loc></url>
+  <url><loc>https://YOUR-PUBLIC-DOMAIN/products</loc></url>
+  <url><loc>https://YOUR-PUBLIC-DOMAIN/bulk</loc></url>
+  <url><loc>https://YOUR-PUBLIC-DOMAIN/delivery</loc></url>
+  <url><loc>https://YOUR-PUBLIC-DOMAIN/about</loc></url>
+  <url><loc>https://YOUR-PUBLIC-DOMAIN/contact</loc></url>
+</urlset>
+
